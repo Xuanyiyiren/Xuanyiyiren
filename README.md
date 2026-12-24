@@ -9,11 +9,11 @@ Previously, I completed my undergraduate studies in Nuclear Technology and Nucle
 <!--START_SECTION:waka-->
 
 ```txt
-C++           13 hrs 26 mins        ███████▓░░░░░░░░░░░░░░░░░   30.72 %
-Markdown      11 hrs 34 mins        ██████▓░░░░░░░░░░░░░░░░░░   26.46 %
-Other         8 hrs 34 mins         █████░░░░░░░░░░░░░░░░░░░░   19.61 %
-Python        3 hrs 37 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   08.29 %
-Bash          1 hr 16 mins          ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.92 %
+Markdown      12 hrs 18 mins        ███████░░░░░░░░░░░░░░░░░░   27.79 %
+C++           11 hrs 16 mins        ██████▒░░░░░░░░░░░░░░░░░░   25.49 %
+Other         8 hrs 20 mins         ████▓░░░░░░░░░░░░░░░░░░░░   18.85 %
+Python        6 hrs 27 mins         ███▓░░░░░░░░░░░░░░░░░░░░░   14.59 %
+Bash          1 hr 16 mins          ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.88 %
 ```
 
 <!--END_SECTION:waka-->
